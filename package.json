@@ -1,0 +1,12 @@
+{
+  "name": "click-my-butt",
+  "version": "1.0.0",
+  "description": "Een simpele webapp: click-my-butt",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
